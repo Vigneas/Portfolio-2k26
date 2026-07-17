@@ -1,0 +1,6 @@
+{
+  "name": "Bespoke Portfolio & Banner Designer",
+  "description": "An elegant, high-fidelity portfolio and academic workspace for Vigneas Swagat, specializing in Artificial Intelligence and Machine Learning at Kalasalingam Academy of Research and Education (KARE).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
